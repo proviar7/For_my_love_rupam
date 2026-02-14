@@ -1,0 +1,96 @@
+:root {
+    --val-red: #ff4d6d;
+    --val-pink: #ff85a1;
+    --val-dark: #590d22;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #000;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Button Logic Slide 1 */
+.btn-group {
+    position: relative;
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+#yesBtn {
+    background: var(--val-red);
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 1000;
+    transition: all 0.1s ease;
+}
+
+#noBtn {
+    background: #333;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+/* Slide 2 Design */
+.main-love-text { font-size: 3rem; color: var(--val-pink); }
+.name { color: var(--val-red); text-shadow: 0 0 10px var(--val-red); }
+.from-text { font-size: 1.2rem; font-style: italic; }
+
+/* Slide 4 Slider */
+.slider-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 40px 0;
+}
+.char { font-size: 2.5rem; }
+input[type=range] { width: 200px; cursor: pointer; }
+
+/* Shayari Box */
+.shayari-container {
+    background: rgba(255, 77, 109, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid var(--val-pink);
+    line-height: 1.8;
+}
+
+/* Finale */
+.grand-love { font-size: 4rem; animation: pulse 1s infinite; }
+.heart-animation { font-size: 5rem; margin-top: 20px; }
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.next-btn {
+    background: none;
+    border: 2px solid var(--val-pink);
+    color: white;
+    padding: 10px 20px;
+    margin-top: 30px;
+    border-radius: 20px;
+    cursor: pointer;
+}

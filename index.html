@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine Special for Rupam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stars"></div>
+
+<section class="section" id="slide1">
+    <h1>Hi Rupam... ❤️</h1>
+    <p class="question">Will you be my Valentine?</p>
+    <div class="btn-group">
+        <button id="yesBtn" onclick="nextSlide('slide2')">Yes</button>
+        <button id="noBtn">No</button>
+    </div>
+</section>
+
+<section class="section" id="slide2" style="display:none;">
+    <div class="love-card">
+        <h1 class="main-love-text">I Love You <span class="name">Rupam</span></h1>
+        <p class="from-text">(From: Chhota Babu)</p>
+    </div>
+    <button class="next-btn" onclick="nextSlide('slide3')">Touch my heart ❤️</button>
+</section>
+
+<section class="section" id="slide3" style="display:none;">
+    <div class="shayari-container">
+        <p>"Rupam ke chehre ki chamak hai nirali,<br>
+        Chhota Babu ki har khushi tujhse hai judi wali."</p>
+        <hr>
+        <p>"Zindagi ke har mod par hum saath honge,<br>
+        Rupam aur Chhota Babu hamesha ek duje ke paas honge."</p>
+    </div>
+    <button class="next-btn" onclick="nextSlide('slide4')">Aage badho...</button>
+</section>
+
+<section class="section" id="slide4" style="display:none;">
+    <h2>Slide to get a Kiss! 💋</h2>
+    <div class="slider-wrapper">
+        <span class="char girl">👧</span>
+        <input type="range" id="kissSlider" min="0" max="100" value="0">
+        <span class="char boy">👦</span>
+    </div>
+    <div id="kissEmoji" style="display:none; font-size: 4rem;">👩‍❤️‍💋‍👨</div>
+    <button id="afterKissBtn" class="next-btn" style="display:none;" onclick="nextSlide('slide5')">That was sweet!</button>
+</section>
+
+<section class="section" id="slide5" style="display:none;">
+    <h2>My Promises to You</h2>
+    <ul class="promise-list">
+        <li>I'll always be your 'Chhota Babu'.</li>
+        <li>I'll annoy you forever!</li>
+        <li>I'll never let you go.</li>
+    </ul>
+    <button class="next-btn" onclick="nextSlide('slide6')">Keep going...</button>
+</section>
+
+<section class="section" id="slide6" style="display:none;">
+    <div class="note-box">
+        <h3>A message from my heart...</h3>
+        <p>Rupam, tum sirf mere bf nahi ho, tum meri puri duniya ho. Hamari ladaiyan aur hamara pyar, sab kuch mere liye bohot keemti hai.</p>
+    </div>
+    <button class="next-btn" onclick="nextSlide('slide7')">Final Surprise</button>
+</section>
+
+<section class="section" id="slide7" style="display:none;">
+    <h1 class="grand-love">I LOVE YOU SO MUCH! ❤️</h1>
+    <div class="final-shayari">
+        "Dil ki har dhadkan mein tera hi naam hai,<br>
+        Tujhe paana hi meri zindagi ka inaam hai."
+    </div>
+    <p class="ps-note">(P.S. You're stuck with me forever!)</p>
+    <div class="heart-animation">💖</div>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
